@@ -1,0 +1,40 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1000' height='465' font-family='DejaVu Sans, Arial, sans-serif' font-size='17' fill='#172c42'>
+<rect width='100%' height='100%' fill='white'/>
+<text x='500' y='27' text-anchor='middle'>Токи статора</text>
+<text x='56' y='68' text-anchor='middle'>А</text>
+<text x='530' y='451' text-anchor='middle'>Время, мс</text>
+<path d='M110.0 90 V390' stroke='#d8dfe6'/>
+<text x='110.0' y='415' text-anchor='middle'>0</text>
+<path d='M215.0 90 V390' stroke='#d8dfe6'/>
+<text x='215.0' y='415' text-anchor='middle'>0.2438</text>
+<path d='M320.0 90 V390' stroke='#d8dfe6'/>
+<text x='320.0' y='415' text-anchor='middle'>0.4875</text>
+<path d='M424.99999999999994 90 V390' stroke='#d8dfe6'/>
+<text x='424.99999999999994' y='415' text-anchor='middle'>0.7313</text>
+<path d='M530.0 90 V390' stroke='#d8dfe6'/>
+<text x='530.0' y='415' text-anchor='middle'>0.975</text>
+<path d='M635.0 90 V390' stroke='#d8dfe6'/>
+<text x='635.0' y='415' text-anchor='middle'>1.219</text>
+<path d='M739.9999999999999 90 V390' stroke='#d8dfe6'/>
+<text x='739.9999999999999' y='415' text-anchor='middle'>1.463</text>
+<path d='M845.0 90 V390' stroke='#d8dfe6'/>
+<text x='845.0' y='415' text-anchor='middle'>1.706</text>
+<path d='M950.0 90 V390' stroke='#d8dfe6'/>
+<text x='950.0' y='415' text-anchor='middle'>1.95</text>
+<path d='M110 390.0 H950' stroke='#d8dfe6'/>
+<text x='56' y='396.0' text-anchor='middle'>-4.412</text>
+<path d='M110 330.0 H950' stroke='#d8dfe6'/>
+<text x='56' y='336.0' text-anchor='middle'>-2.325</text>
+<path d='M110 270.0 H950' stroke='#d8dfe6'/>
+<text x='56' y='276.0' text-anchor='middle'>-0.2379</text>
+<path d='M110 210.0 H950' stroke='#d8dfe6'/>
+<text x='56' y='216.0' text-anchor='middle'>1.849</text>
+<path d='M110 150.0 H950' stroke='#d8dfe6'/>
+<text x='56' y='156.0' text-anchor='middle'>3.936</text>
+<path d='M110 90.0 H950' stroke='#d8dfe6'/>
+<text x='56' y='96.0' text-anchor='middle'>6.023</text>
+<text x='235' y='64' fill='#155489' text-anchor='middle'>iA</text>
+<polyline points='110.00,371.58 131.54,370.17 153.08,368.75 174.62,367.31 196.15,365.85 217.69,364.38 239.23,362.89 260.77,361.38 282.31,359.86 303.85,358.33 325.38,356.78 346.92,355.22 368.46,353.64 390.00,352.05 411.54,350.44 433.08,348.82 454.62,347.19 476.15,345.54 497.69,343.88 519.23,342.21 540.77,340.53 562.31,338.83 583.85,337.13 605.38,335.41 626.92,333.68 648.46,331.94 670.00,330.19 691.54,328.42 713.08,326.65 734.62,324.87 756.15,323.08 777.69,321.28 799.23,319.47 820.77,317.65 842.31,315.83 863.85,314.00 885.38,312.15 906.92,310.30 928.46,308.45 950.00,306.58' stroke='#155489' stroke-width='1.8' stroke-dasharray='none' fill='none'/>
+<text x='500' y='64' fill='#b53043' text-anchor='middle'>iC</text>
+<polyline points='110.00,113.07 131.54,112.61 153.08,112.17 174.62,111.75 196.15,111.37 217.69,111.00 239.23,110.66 260.77,110.34 282.31,110.05 303.85,109.78 325.38,109.53 346.92,109.31 368.46,109.12 390.00,108.94 411.54,108.80 433.08,108.67 454.62,108.57 476.15,108.50 497.69,108.45 519.23,108.42 540.77,108.42 562.31,108.44 583.85,108.49 605.38,108.56 626.92,108.66 648.46,108.78 670.00,108.92 691.54,109.09 713.08,109.29 734.62,109.51 756.15,109.75 777.69,110.01 799.23,110.30 820.77,110.62 842.31,110.96 863.85,111.32 885.38,111.70 906.92,112.11 928.46,112.55 950.00,113.01' stroke='#b53043' stroke-width='1.8' stroke-dasharray='none' fill='none'/>
+</svg>

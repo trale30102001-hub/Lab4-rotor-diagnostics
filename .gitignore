@@ -7,3 +7,7 @@ demo_data/
 demo_results*/
 .DS_Store
 measurements.csv
+
+# Only the eight synthetic training files are intended for GitHub.
+!/example/input/LR3/40/C[1-4]_1.mat
+!/example/input/LR4/40/C[1-4]_1.mat

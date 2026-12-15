@@ -1,5 +1,7 @@
 # Hướng dẫn nhanh · Thí nghiệm 4
 
+**[Xem ví dụ 40 Hz hoàn chỉnh](example/README.md)** · Xem [8 tệp MAT mô phỏng](example/input/), [đồ thị và bảng tính](example/output/40Hz/) ngay trên GitHub. Sau khi cài thư viện, chạy `julia --project=. example/run_example.jl` để xử lý đúng 8 tệp có sẵn. Đối chiếu thư mục results_example với example/output. Thời lượng mô phỏng TN3 và TN4 là 0,40 s và 0,80 s. Không dùng các số liệu này thay cho kết quả đo thật.
+
 Gói này xử lý bản ghi 2U + 2I của động cơ không đồng bộ. Bạn cần Julia từ 1.10. Mở terminal trong thư mục chứa run.jl sau khi giải nén. Chạy riêng từng lệnh.
 
 ## Chạy thử trước khi có dữ liệu
