@@ -1,0 +1,9 @@
+data/*
+!data/README.md
+*.mat
+*.MAT
+results*/
+demo_data/
+demo_results*/
+.DS_Store
+measurements.csv
